@@ -12,6 +12,7 @@ The type can be:
 * test: if we add or fix tests.
 * ci: the change affects configuration files and scripts related to continuous integration.
 * docs: when only documentation is modified.
+
 The commit message must be a summary of the changes made, in english.
 _Ref_ references a specific issue in Github while _Closes_ signals that the commit closes the issue.
 
