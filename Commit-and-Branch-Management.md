@@ -26,6 +26,6 @@ Any new feature-inducing branches must always be created from _develop_. The nam
 Allowed types:
 * feat: for new features.
 * fix: to fix bugs
-* docs to add or modify documentation
+* docs: to add or modify documentation
 
 For example, let's say there needs to be a new branch for the Work Item #6 called "Crud notepad", then the name should be something like `feature/WI6-notepad`.
