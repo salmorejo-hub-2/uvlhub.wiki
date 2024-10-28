@@ -21,11 +21,11 @@ Any type of branch must always be linked with an existing issue.
 ### Feature branch
 Any new feature-inducing branches must always be created from _develop_. The naming convention will be the following:
 ```
-<type>/<WI-number[1-6]>:<name-of-the-WI>
+<type>/<WI-number[1-6]>-<name-of-the-WI>
 ```
 Allowed types:
 * feat: for new features.
 * fix: to fix bugs
 * docs to add or modify documentation
 
-For example, let's say there needs to be a new branch for the Work Item #6 called "Crud notepad", then the name should be something like `feature/WI6:notepad`.
+For example, let's say there needs to be a new branch for the Work Item #6 called "Crud notepad", then the name should be something like `feature/WI6-notepad`.
