@@ -28,4 +28,4 @@ Allowed types:
 * fix: to fix bugs
 * docs: to add or modify documentation
 
-For example, let's say there needs to be a new branch for the Work Item #6 called "Crud notepad", then the name should be something like `feature/WI6-notepad`.
+For example, let's say there needs to be a new branch for the Work Item #6 called "Crud notepad", then the name should be something like `feat/WI6-notepad`.
