@@ -5,7 +5,7 @@ When naming a issue the title should contain the number of the Work Item describ
 Then a priority and type is defined following this criteria:
 
 > Priorities: 
-Can be added in the title as _#priority: <type>_ or labeled as _P[0-2]_ in the github proyect.
+Can be added in the title as _#priority: type_ or labeled as _P[0-2]_ in the github proyect.
 * Critical: top priority, needs to be solve in the next 3 days. `(#priority: critical / P0)`
 * Medium: solve it in less than a week. `(#priority: medium / P1)`
 * Low: it can be solved whenever. `(#priority: low / P2)`
