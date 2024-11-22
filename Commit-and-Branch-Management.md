@@ -13,7 +13,7 @@ The type can be:
 * ci: the change affects configuration files and scripts related to continuous integration.
 * docs: when only documentation is modified.
 
-The commit message must be a summary of the changes made, in english and _Ref_ references a specific issue in Github while _Closes_ signals that the commit closes the issue.
+The commit message must be a summary of the changes made, in english and `Ref` references a specific issue in Github while `Closes` signals that the commit closes the issue.
 
 ## Branches
 Any type of branch must always be linked with an existing issue.
