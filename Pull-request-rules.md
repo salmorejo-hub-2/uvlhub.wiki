@@ -1,7 +1,7 @@
 This page defines the rules to follow when doing a pull request in main or to the organization's main repository.
 
 ## Naming rules
-The structure of a [Pull Request] should be:
+The structure of a _Pull Request_ should be:
 
 ```
 <type>/WI[1-6] [name] [Ref #X | Close #X] 
