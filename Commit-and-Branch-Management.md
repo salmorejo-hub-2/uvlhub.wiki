@@ -1,7 +1,7 @@
 This page serves as a guide for some aspects of code management, in this way, our repository will be cohesive and homogeneous.
 
 ## Commits
-We will follow the standard [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/). It allows a clear and quick way of writing a commit message. The structure is the following:
+We will follow a similar approach to the standard [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/). It allows a clear and quick way of writing a commit message. The structure is the following:
 
 ```
 <type>: <commit message> [Ref #X | Closes #X] 
