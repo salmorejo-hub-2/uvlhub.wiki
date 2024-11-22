@@ -1,0 +1,15 @@
+This page defines the rules to follow when doing a pull request in main or to the organization's main repository.
+
+## Naming rules
+The structure of a [Pull Request] should be:
+
+```
+<type>/WI[1-6] [name] [Ref #X | Close #X] 
+```
+The type can be:
+* type: must be the same type as the branch is gonna be merged. 
+* name: name of the WI or the issue the branch is related. 
+* Ref/Close: links the pull request to the related issue and if this merge closes it.
+
+## Review and test
+The branch must pass all automatic test and must be confirmed by another member before merging.
