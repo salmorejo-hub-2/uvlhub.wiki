@@ -12,10 +12,10 @@ Can be added in the title as _#priority: <type>_ or labeled as _P[0-2]_ in the g
 
 > Types:
 Can be added in the title as _#<type>_ or labeled in the github proyect.
-Incidence: something broke or needs to be fixed. (#incidence / label: bug)
-Documentation: there is a need for a documentation on something. (#documentation / label: documentation)
-Material: Request for an integration of material from another issue needed to progress. (#material / label: material)
-Task: work item that needs to be done. (#enhancement / label: enhancement)
+* Incidence: something broke or needs to be fixed. (#incidence / label: bug)
+* Documentation: there is a need for a documentation on something. (#documentation / label: documentation)
+* Material: Request for an integration of material from another issue needed to progress. (#material / label: material)
+* Task: work item that needs to be done. (#enhancement / label: enhancement)
 
 
 
