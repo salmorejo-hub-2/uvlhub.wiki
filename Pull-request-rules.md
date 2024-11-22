@@ -8,7 +8,7 @@ The structure of a _Pull Request_ should be:
 ```
 The type can be:
 * type: must be the same type as the branch is gonna be merged. 
-* WI: mumber of the work item related to the pull request, if it's not related to one this part is skipped.
+* WI: number of the work item related to the pull request, if it's not related to one this part is skipped.
 * name: name of the WI or the issue the branch is related. 
 * Ref/Close: links the pull request to the related issue and if this merge closes it.
 
