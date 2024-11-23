@@ -17,9 +17,7 @@ The commit message must be a summary of the changes made, in english and `Ref` r
 
 ## Branches
 Any type of branch must always be linked with an existing issue.
-
-### Feature branch
-Any new feature-inducing branches must always be created from _develop_. The naming convention will be the following:
+The naming convention will be the following:
 ```
 <type>/<WI-number[1-6]>-<name-of-the-WI>
 ```
