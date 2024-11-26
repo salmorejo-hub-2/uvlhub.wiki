@@ -15,5 +15,5 @@ Can be added in the title as _#type_ or labeled in the Github project.
 * Incidence: something broke or needs to be fixed. `(#incidence / label: bug)`
 * Documentation: there is a need for a documentation on something. `(#documentation / label: documentation)`
 * Material: Request for an integration of material from another issue needed to progress. `(#material / label: material)`
-* Task: work item that needs to be done. `(#enhancement / label: enhancement)`
+* Task: work item or any new feature that needs to be done. `(#enhancement / label: enhancement)`
 
