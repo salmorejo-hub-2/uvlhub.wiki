@@ -13,4 +13,4 @@ The type can be:
 * Ref/Close: links the pull request to the related issue and if this merge closes it.
 
 ## Review and test
-The branch must pass all automatic test and must be confirmed by another member before merging.
+The Pull Request must contain the changes the branch has and must pass all automatic test and must be confirmed by another member before merging.
