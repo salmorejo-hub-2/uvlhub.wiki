@@ -1,5 +1,6 @@
 Welcome to the salmorejo-hub-2 wiki!
 
+## Group information 
 
 **Group:** 2  
 **Teacher:** Belén Ramos  
