@@ -9,7 +9,7 @@ We will follow a similar approach to the standard [Conventional Commits](https:/
 The type can be:
 * fix: a commit to patch a bug in the code. 
 * feat: a commit that introduces a new feature to the code. 
-* test: if we add or fix tests.
+* test: if we add or change tests.
 * ci: the change affects configuration files and scripts related to continuous integration.
 * docs: when only documentation is modified.
 
