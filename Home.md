@@ -4,8 +4,8 @@ Welcome to the salmorejo-hub-2 wiki!
 
 **Group:** 2  
 **Teacher:** Belén Ramos  
-**Our Repositorio:** https://github.com/salmorejo-hub-2/uvlhub  
-**Main Repositorio:** https://github.com/salmorejo-hub/uvlhub
+**Our Repository:** https://github.com/salmorejo-hub-2/uvlhub  
+**Main Repository:** https://github.com/salmorejo-hub/uvlhub
 
 
 **Team:**
