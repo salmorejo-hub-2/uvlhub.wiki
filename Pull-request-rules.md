@@ -13,4 +13,4 @@ The type can be:
 * Ref/Close: links the pull request to the related issue (only if the issue is in this repo and not in the upstream) and if this merge closes it.
 
 ## Review and test
-The Pull Request must contain the changes the branch has and must pass all automatic test and must be confirmed by another member before merging. In the case that the added changes don't have any connection with other active modules then the Pull request is allowed to bypass these restrictions.
+The Pull Request must contain the changes the branch has and must pass all automatic test and must be confirmed by another member before merging. In the case that the added changes don't have any connection with other active modules (such as changes in workflows) then the Pull request is allowed to bypass these restrictions.
