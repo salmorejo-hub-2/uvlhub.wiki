@@ -1,5 +1,7 @@
 Welcome to the salmorejo-hub-2 wiki!
 
+![Salmorejo](https://www.cnature.es/wp-content/uploads/2020/08/salmorejo-tradicional.jpg)
+
 ## Group information 
 
 **Group:** 2  
