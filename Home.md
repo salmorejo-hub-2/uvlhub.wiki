@@ -11,7 +11,7 @@ Welcome to the salmorejo-hub-2 wiki!
 
 
 **Team:**
-- **Javier Aponte Pozón** - javapozon@alum.us.es
+- **Javier Aponte Pozón** - javapopoz@alum.us.es
 - **Javier Muñoz Romero** - javmunrom@alum.us.es
 - **Juan Núñez Sánchez** - juanunsan2@alum.us.es
 - **Jose María Portela Huerta** - josporhue@alum.us.es
