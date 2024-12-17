@@ -4,7 +4,7 @@ This page defines the rules to follow when doing a pull request in main or to th
 The structure of a _Pull Request_ should be:
 
 ```
-<type>/WI2.[1-6] [name] [Ref #X | Close #X] 
+<type>/WI2.[1-6] [name] [Ref #X | Closes #X] 
 ```
 The type can be:
 * type: must be the same type as the branch is gonna be merged or CI if it's an integration between the main repository and this repository. 
